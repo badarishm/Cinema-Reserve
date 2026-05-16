@@ -1,0 +1,11 @@
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\bin\Debug\net8.0\CineReserve.Model.deps.json
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\bin\Debug\net8.0\CineReserve.Model.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\bin\Debug\net8.0\CineReserve.Model.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\refint\CineReserve.Model.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\CineReserve.Model.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Model\obj\Debug\net8.0\ref\CineReserve.Model.dll

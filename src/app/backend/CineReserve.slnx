@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CineReserve.DAL/CineReserve.DAL.csproj" />
+  <Project Path="CineReserve.Model/CineReserve.Model.csproj" />
+  <Project Path="CineReserve.Service/CineReserve.Service.csproj" />
+  <Project Path="CineReserve/CineReserve.csproj" />
+</Solution>

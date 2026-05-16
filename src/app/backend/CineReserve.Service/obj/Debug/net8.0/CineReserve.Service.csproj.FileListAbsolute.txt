@@ -1,0 +1,17 @@
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.Service.deps.json
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.Service.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.Service.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.DAL.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.Model.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.DAL.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\bin\Debug\net8.0\CineReserve.Model.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineRese.9F66C9FB.Up2Date
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\refint\CineReserve.Service.dll
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\CineReserve.Service.pdb
+C:\Users\DELL\source\repos\CineReserve\CineReserve.Service\obj\Debug\net8.0\ref\CineReserve.Service.dll
