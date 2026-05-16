@@ -1,0 +1,74 @@
+<div class="register-page">
+
+  <div class="register-card">
+
+    <div class="logo">
+      🎬
+    </div>
+
+    <h1>Create an Account</h1>
+    <p class="subtitle">Register to manage bookings and access the dashboard.</p>
+
+    <div *ngIf="errorMessage" class="alert alert-danger alert-dismissible fade show" role="alert">
+      {{ errorMessage }}
+      <button type="button" class="btn-close" (click)="errorMessage = ''"></button>
+    </div>
+
+    <div *ngIf="successMessage" class="alert alert-success alert-dismissible fade show" role="alert">
+      {{ successMessage }}
+      <button type="button" class="btn-close" (click)="successMessage = ''"></button>
+    </div>
+
+    <div class="form-group">
+      <label>Name</label>
+      <input
+        type="text"
+        [(ngModel)]="name"
+        placeholder="Enter Name"
+        [disabled]="isLoading">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input
+        type="email"
+        [(ngModel)]="email"
+        placeholder="Enter Email"
+        [disabled]="isLoading">
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <input
+        type="password"
+        [(ngModel)]="password"
+        placeholder="Enter Password"
+        (keyup.enter)="register()"
+        [disabled]="isLoading">
+    </div>
+
+    <div class="form-group">
+      <label>Confirm Password</label>
+      <input
+        type="password"
+        [(ngModel)]="confirmPassword"
+        placeholder="Confirm Password"
+        (keyup.enter)="register()"
+        [disabled]="isLoading">
+    </div>
+
+    <button
+      class="register-btn w-100"
+      (click)="register()"
+      [disabled]="isLoading">
+      {{ isLoading ? 'Registering...' : 'Create Account' }}
+    </button>
+
+    <p class="register-text">
+      Already have an account?
+      <a routerLink="/">Login</a>
+    </p>
+
+  </div>
+
+</div>

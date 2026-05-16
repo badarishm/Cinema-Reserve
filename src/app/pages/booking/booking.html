@@ -1,0 +1,60 @@
+<div class="container mt-4">
+
+  <h2 class="mb-4">
+
+    Select Seats
+
+  </h2>
+
+  <div class="d-flex flex-wrap">
+
+    <button
+      *ngFor="let seat of seats"
+
+      class="btn m-1"
+
+      [ngClass]="
+      seat.selected
+      ? 'btn-primary'
+      : 'btn-success'"
+
+      (click)="selectSeat(seat)">
+
+      {{seat.row}}{{seat.number}}
+
+    </button>
+
+  </div>
+
+
+  <div class="mt-4">
+
+    <h5>
+
+      Selected Seats:
+
+      {{selectedSeats.length}}
+
+    </h5>
+
+  </div>
+
+
+  <button
+    class="btn btn-dark mt-3"
+    (click)="bookSeats()">
+
+    Confirm Booking
+
+  </button>
+
+
+  <div
+    class="alert alert-info mt-4"
+    *ngIf="bookingMessage">
+
+    {{bookingMessage}}
+
+  </div>
+
+</div>

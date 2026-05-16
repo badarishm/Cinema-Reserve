@@ -1,0 +1,13 @@
+.menu-card {
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+
+  transform: scale(1.05);
+
+  background-color: #f8f9fa;
+}

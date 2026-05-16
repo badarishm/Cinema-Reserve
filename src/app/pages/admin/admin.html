@@ -1,0 +1,214 @@
+<nav class="navbar navbar-dark bg-dark mb-5">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1">CineReserve - Admin Panel</span>
+    <button class="btn btn-outline-light" (click)="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="container mt-5">
+
+  <h1 class="mb-4">Admin Dashboard</h1>
+
+  <!-- ADD MOVIE -->
+
+  <div class="card p-4 mb-5">
+
+    <h2>Add Movie</h2>
+
+    <input
+      type="text"
+      class="form-control mb-3"
+      placeholder="Title"
+      [(ngModel)]="movie.title">
+
+    <input
+      type="text"
+      class="form-control mb-3"
+      placeholder="Genre"
+      [(ngModel)]="movie.genre">
+
+    <input
+      type="number"
+      class="form-control mb-3"
+      placeholder="Duration"
+      [(ngModel)]="movie.duration">
+
+    <button
+      class="btn btn-dark w-100"
+      (click)="addMovie()">
+
+      Add Movie
+
+    </button>
+
+  </div>
+
+  <!-- MOVIES TABLE -->
+
+  <div class="card p-4 mb-5">
+
+    <h2>Movies</h2>
+
+    <table class="table table-bordered">
+
+      <thead>
+
+        <tr>
+
+          <th>Id</th>
+          <th>Title</th>
+          <th>Genre</th>
+          <th>Duration</th>
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let movie of movies">
+
+          <td>{{movie.id}}</td>
+          <td>{{movie.title}}</td>
+          <td>{{movie.genre}}</td>
+          <td>{{movie.duration}}</td>
+
+          <td>
+
+            <button
+              class="btn btn-danger"
+              (click)="deleteMovie(movie.id)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <!-- ADD SHOWTIME -->
+
+  <div class="card p-4 mb-5">
+
+    <h2>Add Showtime</h2>
+
+    <input
+      type="number"
+      class="form-control mb-3"
+      placeholder="Movie Id"
+      [(ngModel)]="showtime.movieId">
+
+    <input
+      type="datetime-local"
+      class="form-control mb-3"
+      [(ngModel)]="showtime.showTime">
+
+    <input
+      type="number"
+      class="form-control mb-3"
+      placeholder="Price"
+      [(ngModel)]="showtime.price">
+
+    <button
+      class="btn btn-success w-100"
+      (click)="addShowtime()">
+
+      Add Showtime
+
+    </button>
+
+  </div>
+
+  <!-- SHOWTIMES TABLE -->
+
+  <div class="card p-4 mb-5">
+
+    <h2>Showtimes</h2>
+
+    <table class="table table-bordered table-hover">
+
+      <thead class="table-dark">
+
+        <tr>
+
+          <th>Id</th>
+          <th>Movie Id</th>
+          <th>Show Time</th>
+          <th>Price</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let show of showtimes">
+
+          <td>{{show.id}}</td>
+          <td>{{show.movieId}}</td>
+          <td>{{show.showTime | date: 'dd/MM/yyyy HH:mm'}}</td>
+          <td>₹{{show.price}}</td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <!-- BOOKINGS TABLE -->
+
+  <div class="card p-4 mb-5">
+
+    <h2>Bookings</h2>
+
+    <table class="table table-bordered table-hover">
+
+      <thead class="table-dark">
+
+        <tr>
+
+          <th>Booking Id</th>
+          <th>User Id</th>
+          <th>Showtime Id</th>
+          <th>Seats</th>
+          <th>Total Amount</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let booking of bookings">
+
+          <td>{{booking.bookingId}}</td>
+          <td>{{booking.userId}}</td>
+          <td>{{booking.showtimeId}}</td>
+          <td>{{booking.seats}}</td>
+          <td>₹{{booking.totalAmount}}</td>
+
+        </tr>
+
+        <tr *ngIf="bookings.length === 0">
+
+          <td colspan="5" class="text-center text-muted">No bookings available</td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

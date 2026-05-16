@@ -1,0 +1,9 @@
+button {
+
+  min-width: 70px;
+}
+
+.btn-primary {
+
+  transform: scale(1.05);
+}

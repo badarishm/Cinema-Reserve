@@ -1,0 +1,155 @@
+<nav class="navbar navbar-dark bg-dark mb-4">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1">CineReserve - User Dashboard</span>
+    <button class="btn btn-outline-light" (click)="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <div class="mb-4">
+
+    <h2 class="fw-bold text-dark">Welcome to CineReserve</h2>
+
+  </div>
+
+
+  <!-- MENU SECTION -->
+
+  <div class="row mb-5">
+
+    <!-- Movies -->
+
+    <div class="col-md-4">
+
+      <div
+        class="card shadow text-center p-4 menu-card"
+        (click)="scrollToShows()">
+
+        <h4>🎬 Movies</h4>
+
+        <p>
+          View all movies
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- Showtimes -->
+
+    <div class="col-md-4">
+
+      <div
+        class="card shadow text-center p-4 menu-card"
+        (click)="scrollToShows()">
+
+        <h4>⏰ Showtimes</h4>
+
+        <p>
+          Browse timings
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- Booking -->
+
+    <div class="col-md-4">
+
+      <div
+        class="card shadow text-center p-4 menu-card"
+        (click)="goFirstBooking()">
+
+        <h4>🎟 Book Tickets</h4>
+
+        <p>
+          Select seats
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- SHOWTIME LIST -->
+
+  <h3 class="mb-4">
+
+    Available Showtimes
+
+  </h3>
+
+  <div class="row" id="shows-section">
+
+    <div
+      class="col-md-4 mb-4"
+      *ngFor="let show of shows">
+
+      <div
+        class="card shadow-lg border-0">
+
+        <div class="card-body">
+
+          <h3 class="text-primary">
+
+            {{show.movie?.title}}
+
+          </h3>
+
+          <p>
+
+            <b>Genre:</b>
+
+            {{show.movie?.genre}}
+
+          </p>
+
+          <p>
+
+            <b>Duration:</b>
+
+            {{show.movie?.durationMinutes}}
+            mins
+
+          </p>
+
+          <p>
+
+            <b>Show Time:</b>
+
+            {{show.showDateTime}}
+
+          </p>
+
+          <p>
+
+            <b>Price:</b>
+
+            ₹{{show.basePrice}}
+
+          </p>
+
+          <button
+            class="btn btn-dark w-100"
+            (click)="book(show.showtimeId)">
+
+            Book Seats
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
